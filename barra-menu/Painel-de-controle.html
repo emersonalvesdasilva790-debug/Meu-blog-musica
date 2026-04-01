@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle - Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/painel-de-controle.css">
+</head>
+<body>
+    <header class="topo-painel">
+        <div class="logo-painel">
+            <h1>Louvor e Ritmo <span>Painel ADM</span></h1>
+        </div>
+        <div class="usuario-adm">
+            <span>Olá, Emerson Alves</span>
+            <a href="../index.html" class="btn-sair">Voltar ao Blog</a>
+        </div>
+    </header>
+
+    <main class="container-painel">
+        <aside class="menu-adm">
+            <nav>
+                <a href="#" class="active"> Estatísticas</a>
+            </nav>
+        </aside>
+
+        <section class="conteudo-adm">
+            <h2>Visão Geral</h2>
+            
+            <div class="cards-stats">
+                <div class="card">
+                    <h3>Total de Visualizações</h3>
+                    <p class="numero">12.450</p>
+                    <span class="tendencia">+5% este mês</span>
+                </div>
+                <div class="card">
+                    <h3>Artigos Publicados</h3>
+                    <p class="numero">48</p>
+                    <span class="tendencia">Bateria e Adoração</span>
+                </div>
+                <div class="card">
+                    <h3>Novas Opiniões</h3>
+                    <p class="numero">15</p>
+                    <span class="tendencia">Aguardando moderação</span>
+                </div>
+            </div>
+
+            <div class="tabela-posts">
+                <h3>Artigos Recentes</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Título</th>
+                            <th>Data</th>
+                            <th>Status</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>5 Dicas para Bateria no Louvor</td>
+                            <td>02/02/2025</td>
+                            <td><span class="status pub">Publicado</span></td>
+                            <td><button class="btn-edit">Editar</button> <button class="btn-del">Excluir</button></td>
+                        </tr>
+                        <tr>
+                            <td>A Unidade no Ministério</td>
+                            <td>10/02/2025</td>
+                            <td><span class="status pub">Publicado</span></td>
+                            <td><button class="btn-edit">Editar</button> <button class="btn-del">Excluir</button></td>
+                        </tr>
+                        <tr>
+                            <td>Novas Técnicas de Viradas</td>
+                            <td>--/--/----</td>
+                            <td><span class="status rasc">Rascunho</span></td>
+                            <td><button class="btn-edit">Editar</button> <button class="btn-del">Excluir</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+<script src="../js/Painel-de-controle.js"></script>
+</body>
+</html>

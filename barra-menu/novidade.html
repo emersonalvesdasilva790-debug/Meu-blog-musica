@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receber Novidades - Blog Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/novidade.css">
+</head>
+<body>
+    <header>
+        <h1>Louvor e Ritmo</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="../index.html">Início</a></li>
+                <li><a href="./artigo.html">Artigos</a></li>
+                <li><a href="./dicas-de-musica.html">Dicas de Música</a></li>
+                <li><a href="./contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="conteudo">
+            <h2>Receba Novidades do Blog Louvor e Ritmo</h2>
+            <p>
+                Fique por dentro das novas publicações, dicas musicais, reflexões espirituais e conteúdos exclusivos sobre louvor e adoração.
+                Inscreva-se abaixo e receba nossas atualizações diretamente em seu e-mail.
+            </p>
+
+            <form action="#" method="post" class="form-novidades">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@dominio.com" required>
+
+                <label for="frequencia">Frequência de envio</label>
+                <select id="frequencia" name="frequencia" required>
+                    <option value="">Selecione...</option>
+                    <option value="semanal">Semanal</option>
+                    <option value="quinzenal">Quinzenal</option>
+                    <option value="mensal">Mensal</option>
+                </select>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+
+            <div class="mensagem-extra">
+                <p>💡 <strong>Dica:</strong> Após se cadastrar, verifique sua caixa de entrada ou a pasta de spam para confirmar sua inscrição e não perder nenhuma novidade!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Blog Louvor e Ritmo. Todos os direitos reservados.</p>
+    </footer>
+
+<script src="../js/novidade.js"></script>
+</body>
+</html>

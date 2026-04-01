@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciar Posts - Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/Gerenciamento-de-post.css">
+</head>
+<body>
+    <div class="barra-superior-adm">
+        <a href="../index.html" class="btn-voltar">← Voltar ao Blog</a>
+        <h2>Gerenciamento de Posts</h2>
+        <button class="btn-novo">+ Novo Post</button>
+    </div>
+
+    <main class="container-gerenciamento">
+        <div class="busca-area">
+            <input type="text" placeholder="Pesquisar post pelo título...">
+            <select>
+                <option>Todos</option>
+                <option>Publicados</option>
+                <option>Rascunhos</option>
+            </select>
+        </div>
+
+        <div class="tabela-scroll">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Título do Artigo</th>
+                        <th>Categoria</th>
+                        <th>Status</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>01</td>
+                        <td>5 Dicas para Bateria no Louvor</td>
+                        <td>Técnica</td>
+                        <td><span class="status pub">Publicado</span></td>
+                        <td>
+                            <button class="acao edit">Editar</button>
+                            <button class="acao del">Excluir</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>02</td>
+                        <td>A Unidade no Ministério</td>
+                        <td>Louvor</td>
+                        <td><span class="status pub">Publicado</span></td>
+                        <td>
+                            <button class="acao edit">Editar</button>
+                            <button class="acao del">Excluir</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>03</td>
+                        <td>Novas Técnicas de Virada</td>
+                        <td>Técnica</td>
+                        <td><span class="status rasc">Rascunho</span></td>
+                        <td>
+                            <button class="acao edit">Editar</button>
+                            <button class="acao del">Excluir</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+<script src="../js/Gerenciamento-de-post.js"></script>
+</body>
+</html>

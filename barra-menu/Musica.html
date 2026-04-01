@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Louvor e Ritmo - Player</title>
+    <link rel="stylesheet" href="../css/Musica.css">
+</head>
+<body>
+
+    <header class="header-main">
+        <h1>Louvor e Ritmo</h1>
+        <nav class="nav-links">
+            <a href="../index.html">Início</a>
+            <a href="../barra-menu/artigo.html">Artigos</a>
+            <a href="../barra-menu/Musica.html" class="active"> Música</a>
+            <a href="./contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="intro">
+            <h2>Pesquisar Música e Louvor</h2>
+            <p>Digite o nome do louvor que você deseja ouvir agora para adorar.</p>
+        </section>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Ex: Casa do Pai, Galileu...">
+            <button id="btnBuscar">Buscar Música</button>
+        </div>
+
+        <div id="resultadoBusca"></div>
+    </main>
+
+    <div id="playerFixed" class="player-bar hidden">
+        <div class="playing-now">
+            <strong id="musicTitleDisplay">Nome da Música</strong>
+        </div>
+        <audio id="audioElement" controls></audio>
+    </div>
+
+    <script src="../js/Musica.js"></script>
+</body>
+</html>

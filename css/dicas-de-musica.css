@@ -1,0 +1,168 @@
+/*  BASE  */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #0e4394;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+/*  MENU DE NAVEGAÇÃO  */
+.menu ul {
+    list-style: none;
+}
+
+.menu ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #ff9800;
+}
+
+/* MENU HAMBÚRGUER  */
+.menu-icon {
+    display: none;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    top: 18px;
+    right: 20px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* CONTEÚDO */
+main {
+    padding: 40px 10%;
+}
+
+.conteudo h2 {
+    font-size: 1.8rem;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.conteudo p {
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+article {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-3px);
+}
+
+article h3 {
+    color: #111;
+    margin-bottom: 10px;
+}
+
+article p {
+    color: #555;
+    line-height: 1.5;
+}
+
+article a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #ff9800;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+article a:hover {
+    text-decoration: underline;
+}
+
+/* LISTA DE DICAS */
+.lista-dicas {
+    list-style: square;
+    margin: 15px 0 15px 25px;
+}
+
+.lista-dicas li {
+    margin-bottom: 6px;
+}
+
+/*  RODAPÉ */
+footer {
+    background-color: #102375;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
+
+/*  RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .menu ul {
+        display: none;
+        flex-direction: column;
+        background-color: #1a1a1a;
+        width: 100%;
+        text-align: center;
+        padding-bottom: 10px;
+    }
+
+    .menu ul li {
+        margin: 10px 0;
+    }
+
+    #menu-toggle:checked + .menu-icon + .menu ul {
+        display: flex;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    main {
+        padding: 25px 5%;
+    }
+
+    article {
+        padding: 15px;
+    }
+}

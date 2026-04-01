@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configurações - Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/Configuracoes.css">
+</head>
+<body>
+    <div class="barra-superior-adm">
+        <a href="../index.html" class="btn-voltar">← Voltar ao Blog</a>
+        <h2>Configurações do Sistema</h2>
+        <button type="submit" form="form-config" class="btn-salvar">Salvar Alterações</button>
+    </div>
+
+    <main class="container-config">
+        <form id="form-config">
+            <div class="secao-config">
+                <h3>Identidade do Blog</h3>
+                <div class="campo">
+                    <label>Título do Blog:</label>
+                    <input type="text" value="Louvor e Ritmo">
+                </div>
+                <div class="campo">
+                    <label>Frase de Destaque:</label>
+                    <input type="text" value="Onde o ritmo encontra a adoração">
+                </div>
+            </div>
+
+            <div class="secao-config">
+                <h3>Perfil do Autor</h3>
+                <div class="campo">
+                    <label>Nome:</label>
+                    <input type="text" value="Emerson Alves da Silva">
+                </div>
+                <div class="campo">
+                    <label>Bio curta (Barra Lateral):</label>
+                    <textarea rows="4">Baterista cristão e integrante de ministério de louvor...</textarea>
+                </div>
+            </div>
+
+            <div class="secao-config">
+                <h3>Preferências</h3>
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="coment" checked>
+                    <label for="coment">Permitir novas opiniões de leitores</label>
+                </div>
+                <div class="campo-checkbox">
+                    <input type="checkbox" id="notif">
+                    <label for="notif">Receber notificações por e-mail</label>
+                </div>
+            </div>
+        </form>
+    </main>
+
+<script src="../js/Configuracoes.js"></script>
+</body>
+</html>

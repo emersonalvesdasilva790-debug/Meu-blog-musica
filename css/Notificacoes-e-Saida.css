@@ -1,0 +1,115 @@
+/* ESTILO BASE */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* BARRA SUPERIOR */
+.barra-superior-adm {
+    background-color: #24365d;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barra-superior-adm h2 { margin: 0; font-size: 1.2rem; }
+
+.btn-voltar {
+    color: #cce0ff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.btn-salvar {
+    background-color: #3b5998;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-salvar:hover { background-color: #2d4373; }
+
+/* CONTAINER E CARTÃO */
+.container-conta {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.cartao-perfil {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+.secao-conta {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.secao-conta h3 {
+    margin-top: 0;
+    font-size: 1.1rem;
+    color: #24365d;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* ESTILO DOS CHECKBOXES */
+.campo-checkbox-estilo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.campo-checkbox-estilo:hover {
+    background-color: #f0f4f8;
+}
+
+.campo-checkbox-estilo input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.campo-checkbox-estilo label {
+    cursor: pointer;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* BOTÃO DE SAÍDA */
+.btn-confirmar-saida {
+    background-color: #e74c3c;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    display: block;
+    transition: 0.3s;
+}
+
+.btn-confirmar-saida:hover {
+    background-color: #c0392b;
+}

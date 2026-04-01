@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Conta - Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/Minha-Conta.css">
+</head>
+<body>
+    <div class="barra-superior-adm">
+        <a href="../index.html" class="btn-voltar">← Voltar ao Blog</a>
+        <h2>Minha Conta</h2>
+        <button type="submit" form="form-conta" class="btn-salvar">Salvar Alterações</button>
+    </div>
+
+    <main class="container-conta">
+        <div class="cartao-perfil">
+            <div class="foto-container" id="fotoClick" title="Clique para mudar a foto">
+                <img src="../imag/baquetas.png" alt="Foto de Perfil" id="imagemPreview">
+            </div>
+            <input type="file" id="inputArquivo" accept="image/*" style="display:none">
+            
+            <div class="info-rapida">
+                <h3>Emerson Alves</h3>
+                <p>Administrador do Blog</p>
+            </div>
+        </div>
+
+        <form id="form-conta">
+            <div class="secao-conta">
+                <h3>Dados Pessoais</h3>
+                <div class="campo">
+                    <label>Nome Completo:</label>
+                    <input type="text" value="Emerson Alves da Silva">
+                </div>
+                <div class="campo">
+                    <label>E-mail:</label>
+                    <input type="email" value="contato@louvoreritmo.com">
+                </div>
+            </div>
+
+            <div class="secao-conta">
+                <h3>Segurança</h3>
+                <div class="campo">
+                    <label>Senha Atual:</label>
+                    <input type="password" placeholder="Digite sua senha atual">
+                </div>
+                <div class="campo">
+                    <label>Nova Senha:</label>
+                    <input type="password" placeholder="Mínimo 8 caracteres">
+                </div>
+                <div class="campo">
+                    <label>Confirmar Nova Senha:</label>
+                    <input type="password" placeholder="Repita a nova senha">
+                </div>
+            </div>
+
+            <div class="secao-conta">
+                <h3>Recuperação de Conta</h3>
+                <p style="font-size: 0.85rem; color: #666; margin-bottom: 15px;">
+                    Se você esquecer sua senha, enviaremos um código para o e-mail cadastrado acima.
+                </p>
+                <button type="button" class="btn-recuperar" onclick="alert('Um link de recuperação foi enviado para o seu e-mail!')">
+                    Gerar link de recuperação
+                </button>
+            </div>
+        </form>
+    </main>
+
+    <script>
+        const areaFoto = document.getElementById('fotoClick');
+        const inputArquivo = document.getElementById('inputArquivo');
+        const imagemPreview = document.getElementById('imagemPreview');
+
+        areaFoto.addEventListener('click', () => { inputArquivo.click(); });
+
+        inputArquivo.addEventListener('change', function() {
+            const file = this.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) { imagemPreview.src = e.target.result; }
+                reader.readAsDataURL(file);
+            }
+        });
+    </script>
+
+<script src="../js/Minha-Conta.js"></script>
+</body>
+</html>

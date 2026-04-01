@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificações - Louvor e Ritmo</title>
+    <link rel="stylesheet" href="../css/Notificacoes-e-Saida.css">
+</head>
+<body>
+    <div class="barra-superior-adm">
+        <a href="../index.html" class="btn-voltar">← Voltar ao Blog</a>
+        <h2>Notificações</h2>
+        <button type="submit" form="form-notif" class="btn-salvar">Salvar Filtros</button>
+    </div>
+
+    <main class="container-conta">
+        <div class="cartao-perfil">
+            <h3 style="color: #24365d;">Alertas do Blog</h3>
+            <p style="font-size: 0.9rem; color: #666;">Gerencie como você deseja ser avisado sobre novas interações.</p>
+        </div>
+
+        <form id="form-notif">
+            <div class="secao-conta">
+                <h3>Preferências de Alerta</h3>
+                <div class="campo-checkbox-estilo">
+                    <input type="checkbox" id="coment" checked>
+                    <label for="coment">Novos comentários nos posts</label>
+                </div>
+                <div class="campo-checkbox-estilo">
+                    <input type="checkbox" id="avisos" checked>
+                    <label for="avisos">Avisos de segurança da conta</label>
+                </div>
+                <div class="campo-checkbox-estilo">
+                    <input type="checkbox" id="stats">
+                    <label for="stats">Relatórios mensais de audiência</label>
+                </div>
+            </div>
+        </form>
+    </main>
+
+<script src="../js/Notificacoes.js"></script>
+</body>
+</html>

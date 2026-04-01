@@ -1,0 +1,112 @@
+/* ESTILO BASE */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* BARRA SUPERIOR */
+.barra-superior-adm {
+    background-color: #24365d;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.barra-superior-adm h2 { margin: 0; font-size: 1.2rem; }
+
+.btn-voltar {
+    color: #cce0ff;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.btn-novo {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CONTEÚDO */
+.container-gerenciamento {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.busca-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.busca-area input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.busca-area select {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* TABELA */
+.tabela-scroll {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f8f9fa;
+    color: #666;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+/* STATUS E BOTÕES */
+.status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.status.pub { background: #d4edda; color: #155724; }
+.status.rasc { background: #fff3cd; color: #856404; }
+
+.acao {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-right: 5px;
+}
+
+.acao.edit { background-color: #3498db; color: white; }
+.acao.del { background-color: #e74c3c; color: white; }
+
+.acao:hover { opacity: 0.8; }
